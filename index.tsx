@@ -1,0 +1,1 @@
+// This file is empty because the app is hosted as a pure static HTML page.

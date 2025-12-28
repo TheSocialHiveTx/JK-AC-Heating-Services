@@ -1,0 +1,7 @@
+{
+  "name": "JK AC & Heating Services - Houston HVAC Rebuild",
+  "description": "A conversion-optimized, mobile-first HVAC landing page designed for maximum phone call conversions in the Houston area.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
